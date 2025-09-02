@@ -1,0 +1,177 @@
+body {
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+img {
+  max-width: 300px;
+  max-height: 150px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Section Styling */
+.icp-section, .ethereum-section {
+  margin: 30px 0;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.icp-section {
+  border-left: 4px solid #29abe2;
+}
+
+.ethereum-section {
+  border-left: 4px solid #627eea;
+}
+
+h2 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.4rem;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5em;
+  flex-flow: row wrap;
+  max-width: 500px;
+  margin: 20px auto;
+  align-items: baseline;
+}
+
+input[type="text"], input[type="number"] {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Wallet Connection */
+.wallet-connection {
+  text-align: center;
+  padding: 20px;
+}
+
+.wallet-connection button {
+  background-color: #ff6b35;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+}
+
+.wallet-connection button:hover:not(:disabled) {
+  background-color: #e55a2b;
+}
+
+/* Wallet Info */
+.wallet-info {
+  background-color: #e8f5e8;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #c3e6c3;
+}
+
+.wallet-info p {
+  margin: 5px 0;
+}
+
+/* Contract Actions */
+.contract-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.increment-by {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Greeting */
+#greeting {
+  margin: 15px auto;
+  padding: 15px 30px;
+  border: 1px solid #29abe2;
+  border-radius: 6px;
+  background-color: #e8f4fd;
+  text-align: center;
+}
+
+#greeting:empty {
+  display: none;
+}
+
+/* Divider */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #29abe2, #627eea);
+  margin: 40px 0;
+  border-radius: 1px;
+}
+
+.browser-warning {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  .increment-by {
+    flex-direction: column;
+  }
+  
+  form {
+    flex-direction: column;
+    max-width: 100%;
+  }
+}
